@@ -556,6 +556,8 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/mondrian/proprietary/vendor/firmware/goodix_cfg_group_m11a_new.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/goodix_cfg_group_m11a_new.bin \
     vendor/xiaomi/mondrian/proprietary/vendor/firmware/goodix_firmware_m11a.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/goodix_firmware_m11a.bin \
     vendor/xiaomi/mondrian/proprietary/vendor/firmware/goodix_firmware_m11a_new.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/goodix_firmware_m11a_new.bin \
+    vendor/xiaomi/mondrian/proprietary/vendor/firmware/goodix_normalize.csv:$(TARGET_COPY_OUT_VENDOR)/firmware/goodix_normalize.csv \
+    vendor/xiaomi/mondrian/proprietary/vendor/firmware/goodix_normalize_1.csv:$(TARGET_COPY_OUT_VENDOR)/firmware/goodix_normalize_1.csv \
     vendor/xiaomi/mondrian/proprietary/vendor/lib64/camera/com.qti.sensormodule.mondrian_aac_ov16a1q_front_ii.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/com.qti.sensormodule.mondrian_aac_ov16a1q_front_ii.bin \
     vendor/xiaomi/mondrian/proprietary/vendor/lib64/camera/com.qti.sensormodule.mondrian_aac_ov64b40_wide_ii.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/com.qti.sensormodule.mondrian_aac_ov64b40_wide_ii.bin \
     vendor/xiaomi/mondrian/proprietary/vendor/lib64/camera/com.qti.sensormodule.mondrian_ofilm_ov08d10_ultra_i.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/com.qti.sensormodule.mondrian_ofilm_ov08d10_ultra_i.bin \
@@ -731,6 +733,8 @@ PRODUCT_PACKAGES += \
     com.qti.feature2.swmf \
     com.qti.qseeaon \
     com.qti.qseeutils \
+    com.qti.settings.fillmore \
+    com.qti.settings.sm8450 \
     com.qti.stats.common \
     com.qualcomm.mcx.distortionmapper \
     com.qualcomm.mcx.linearmapper \
@@ -897,4 +901,5 @@ PRODUCT_PACKAGES += \
     vendor.xiaomi.hardware.fx.tunnel@1.0 \
     batterysecret \
     mfp-daemon \
-    vendor.qti.camera.provider@2.7-service_64
+    vendor.qti.camera.provider@2.7-service_64 \
+    touch_report
