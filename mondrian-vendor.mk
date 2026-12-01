@@ -558,6 +558,11 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/mondrian/proprietary/vendor/firmware/goodix_firmware_m11a_new.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/goodix_firmware_m11a_new.bin \
     vendor/xiaomi/mondrian/proprietary/vendor/firmware/goodix_normalize.csv:$(TARGET_COPY_OUT_VENDOR)/firmware/goodix_normalize.csv \
     vendor/xiaomi/mondrian/proprietary/vendor/firmware/goodix_normalize_1.csv:$(TARGET_COPY_OUT_VENDOR)/firmware/goodix_normalize_1.csv \
+    vendor/xiaomi/mondrian/proprietary/vendor/lib/rfsa/adsp/misound_karaoke_res.bin:$(TARGET_COPY_OUT_VENDOR)/lib/rfsa/adsp/misound_karaoke_res.bin \
+    vendor/xiaomi/mondrian/proprietary/vendor/lib/rfsa/adsp/misound_karaokemix_res.bin:$(TARGET_COPY_OUT_VENDOR)/lib/rfsa/adsp/misound_karaokemix_res.bin \
+    vendor/xiaomi/mondrian/proprietary/vendor/lib/rfsa/adsp/misound_res_headphone.bin:$(TARGET_COPY_OUT_VENDOR)/lib/rfsa/adsp/misound_res_headphone.bin \
+    vendor/xiaomi/mondrian/proprietary/vendor/lib/rfsa/adsp/misound_res_spk.bin:$(TARGET_COPY_OUT_VENDOR)/lib/rfsa/adsp/misound_res_spk.bin \
+    vendor/xiaomi/mondrian/proprietary/vendor/lib/rfsa/adsp/misound_res_spk4ch.bin:$(TARGET_COPY_OUT_VENDOR)/lib/rfsa/adsp/misound_res_spk4ch.bin \
     vendor/xiaomi/mondrian/proprietary/vendor/lib64/camera/com.qti.sensormodule.mondrian_aac_ov16a1q_front_ii.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/com.qti.sensormodule.mondrian_aac_ov16a1q_front_ii.bin \
     vendor/xiaomi/mondrian/proprietary/vendor/lib64/camera/com.qti.sensormodule.mondrian_aac_ov64b40_wide_ii.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/com.qti.sensormodule.mondrian_aac_ov64b40_wide_ii.bin \
     vendor/xiaomi/mondrian/proprietary/vendor/lib64/camera/com.qti.sensormodule.mondrian_ofilm_ov08d10_ultra_i.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/com.qti.sensormodule.mondrian_ofilm_ov08d10_ultra_i.bin \
