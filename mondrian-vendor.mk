@@ -741,6 +741,7 @@ PRODUCT_PACKAGES += \
     com.qualcomm.mcx.policy.mfl \
     camera.qcom \
     com.qti.chi.override \
+    fingerprint.goodix_fod \
     libAF \
     libHISCppAlgos \
     libMiMotion \
@@ -790,6 +791,7 @@ PRODUCT_PACKAGES += \
     libeva_util \
     libfastcvdsp_stub \
     libfastcvopt \
+    libgf_hal \
     libhdr10plus \
     libhta \
     libipebpsstriping \
