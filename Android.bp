@@ -10283,7 +10283,7 @@ cc_prebuilt_binary {
                 "com.fingerprints.extension@3.0",
                 "vendor.xiaomi.hardware.fx.tunnel@1.0",
                 "vendor.xiaomi.hw.touchfeature@1.0",
-                "libstagefright_foundation",
+                "libsfoundation_v31",
                 "android.frameworks.sensorservice@1.0",
                 "libmisight",
                 "libc++",
