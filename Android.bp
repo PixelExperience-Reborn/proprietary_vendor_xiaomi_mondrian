@@ -8265,7 +8265,7 @@ cc_prebuilt_library_shared {
             shared_libs: [
                 "libutils",
                 "libcutils",
-                "libstagefright_foundation",
+                "libsfoundation_v31",
                 "liblog",
                 "libxml2",
                 "libcrypto",
@@ -10137,7 +10137,7 @@ cc_prebuilt_library_shared {
                 "libdapparamstorage",
                 "libhidlbase",
                 "vendor.dolby.hardware.dms@2.0",
-                "libstagefright_foundation",
+                "libsfoundation_v31",
                 "libc++",
                 "libc",
                 "libm",
