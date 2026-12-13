@@ -948,6 +948,7 @@ PRODUCT_PACKAGES += \
     vendor_lib_rfsa_adsp_bm2n34_bin \
     vendor_lib_rfsa_adsp_bm2n35_bin \
     vendor_lib_rfsa_adsp_bm2n36_bin \
+    vendor_lib_rfsa_adsp_hrtf5c_bin \
     vendor_lib_rfsa_adsp_libQnnHtpAltPrepV69Skel_so \
     vendor_lib_rfsa_adsp_libSnpeHtpV69Skel_so \
     vendor_lib_rfsa_adsp_libbitml_nsp_v2_skel_so \

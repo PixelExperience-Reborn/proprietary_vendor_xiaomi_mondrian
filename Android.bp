@@ -10747,6 +10747,15 @@ prebuilt_rfsa {
 }
 
 prebuilt_rfsa {
+    name: "vendor_lib_rfsa_adsp_hrtf5c_bin",
+    filename: "hrtf5c.bin",
+    owner: "xiaomi",
+    src: "proprietary/vendor/lib/rfsa/adsp/hrtf5c.bin",
+    relative_install_path: "adsp",
+    soc_specific: true,
+}
+
+prebuilt_rfsa {
     name: "vendor_lib_rfsa_adsp_libQnnHtpAltPrepV69Skel_so",
     filename: "libQnnHtpAltPrepV69Skel.so",
     owner: "xiaomi",
