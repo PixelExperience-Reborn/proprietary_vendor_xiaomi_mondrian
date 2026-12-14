@@ -6,6 +6,7 @@ PRODUCT_SOONG_NAMESPACES += \
     vendor/xiaomi/mondrian
 
 PRODUCT_COPY_FILES += \
+    vendor/xiaomi/mondrian/proprietary/odm/etc/camera/ocr_aio:$(TARGET_COPY_OUT_ODM)/etc/camera/ocr_aio \
     vendor/xiaomi/mondrian/proprietary/vendor/etc/acdbdata/IDP_UPD/IDP_UPD_acdb_cal.acdb:$(TARGET_COPY_OUT_VENDOR)/etc/acdbdata/IDP_UPD/IDP_UPD_acdb_cal.acdb \
     vendor/xiaomi/mondrian/proprietary/vendor/etc/acdbdata/IDP_UPD/IDP_UPD_workspaceFileXml.qwsp:$(TARGET_COPY_OUT_VENDOR)/etc/acdbdata/IDP_UPD/IDP_UPD_workspaceFileXml.qwsp \
     vendor/xiaomi/mondrian/proprietary/vendor/etc/acdbdata/IDP_UPD_diwali/IDP_UPD_diwali_acdb_cal.acdb:$(TARGET_COPY_OUT_VENDOR)/etc/acdbdata/IDP_UPD_diwali/IDP_UPD_diwali_acdb_cal.acdb \
@@ -447,6 +448,7 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/mondrian/proprietary/vendor/etc/camera/xiaomiSceneDetection.xml:$(TARGET_COPY_OUT_VENDOR)/etc/camera/xiaomiSceneDetection.xml \
     vendor/xiaomi/mondrian/proprietary/vendor/etc/dolby/dax-default.xml:$(TARGET_COPY_OUT_VENDOR)/etc/dolby/dax-default.xml \
     vendor/xiaomi/mondrian/proprietary/vendor/etc/dolby_vision.cfg:$(TARGET_COPY_OUT_VENDOR)/etc/dolby_vision.cfg \
+    vendor/xiaomi/mondrian/proprietary/vendor/etc/eva/facedetection/model3.dat:$(TARGET_COPY_OUT_VENDOR)/etc/eva/facedetection/model3.dat \
     vendor/xiaomi/mondrian/proprietary/vendor/etc/init/hw/init.batterysecret.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/hw/init.batterysecret.rc \
     vendor/xiaomi/mondrian/proprietary/vendor/etc/init/hw/init.mi_thermald.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/hw/init.mi_thermald.rc \
     vendor/xiaomi/mondrian/proprietary/vendor/etc/init/vendor.dolby.hardware.dms@2.0-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.dolby.hardware.dms@2.0-service.rc \
@@ -743,6 +745,29 @@ PRODUCT_PACKAGES += \
     com.xiaomi.node.smooth_transition \
     libdepthmapwrapper_secure \
     libQnnHtp \
+    com.xiaomi.plugin.anchor \
+    com.xiaomi.plugin.arcsoftsll \
+    com.xiaomi.plugin.capbokeh \
+    com.xiaomi.plugin.depurple \
+    com.xiaomi.plugin.frontbokeh \
+    com.xiaomi.plugin.fusion \
+    com.xiaomi.plugin.gpu \
+    com.xiaomi.plugin.hdr \
+    com.xiaomi.plugin.ldc \
+    com.xiaomi.plugin.memcpy \
+    com.xiaomi.plugin.miaideblur \
+    com.xiaomi.plugin.miaiie \
+    com.xiaomi.plugin.miaiportraitsupernight \
+    com.xiaomi.plugin.mialgoellc \
+    com.xiaomi.plugin.misegment \
+    com.xiaomi.plugin.offlinepostproc \
+    com.xiaomi.plugin.pureview \
+    com.xiaomi.plugin.relight \
+    com.xiaomi.plugin.skinbeautifier \
+    com.xiaomi.plugin.sr \
+    com.xiaomi.plugin.supermoon \
+    com.xiaomi.plugin.swjpegencode \
+    com.xiaomi.plugin.tsskinbeautifier \
     camx.device@3.2-impl \
     camx.device@3.3-impl \
     camx.device@3.4-impl \
@@ -794,6 +819,7 @@ PRODUCT_PACKAGES += \
     com.qualcomm.mcx.linearmapper \
     com.qualcomm.mcx.policy.mfl \
     camera.qcom \
+    camera.xiaomi \
     com.qti.chi.override \
     fingerprint.goodix_fod \
     libAF \
@@ -805,17 +831,33 @@ PRODUCT_PACKAGES += \
     libSnpeHtpV69Stub \
     libTrueSight \
     libXMFaceFocus \
+    libalAILDC \
+    libalAI_Seg \
+    libalCFR \
     libalLDC \
+    libalNN \
+    libalNN_engine \
+    libalNN_gpu \
+    libalNN_snpe \
     libalhLDC \
+    libanc_dc_base \
     libanc_hdr \
     libanc_supervq \
     libancbase \
     libarc_sat \
     libarc_translate \
     libarcsoft_beautyshot \
+    libarcsoft_dualcam_refocus_image \
     libarcsoft_dualcam_refocus_video \
     libarcsoft_hdr_detection \
+    libarcsoft_high_dynamic_range \
+    libarcsoft_low_light_hdr \
+    libarcsoft_mf_superresolution \
+    libarcsoft_qnnhtp \
     libarcsoft_super_night_detection \
+    libarcsoft_super_night_raw \
+    libarcsoft_zoom_high_dynamic_range \
+    libbeauty_face_interface \
     libbitmlenginev2 \
     libc++_shared \
     libcamera_scene \
@@ -835,7 +877,11 @@ PRODUCT_PACKAGES += \
     libceres \
     libchilog \
     libcom.qti.chinodeutils \
+    libcom.xiaomi.debug \
+    libcom.xiaomi.grallocutils \
     libcom.xiaomi.mawutils \
+    libcom.xiaomi.metadatautils \
+    libcom.xiaomi.pluginutils \
     libcv_common \
     libcvp2_1 \
     libdapparamstorage \
@@ -854,18 +900,25 @@ PRODUCT_PACKAGES += \
     libipebpsstriping170 \
     libipebpsstriping480 \
     libmi_supernight_raw_checker \
+    libmiai_deblur \
+    libmiai_portraitsupernight \
     libmialgo_ai_vision \
     libmialgo_aio_seg \
+    libmialgo_ellc \
     libmialgo_globalsaliency \
+    libmialgo_ie_capture \
     libmialgo_ie_preview \
+    libmialgo_pureView \
     libmialgo_rfs \
     libmialgo_sd \
     libmialgo_utils \
     libmialgo_video_colourkeeping \
     libmialgo_video_enhance \
     libmialgo_video_seg_depth \
+    libmialgoengine \
     libmibokeh_845_video \
     libmibokeh_855 \
+    libmiphone_capture_bokeh_front \
     libmiphone_preview_bokeh_mono \
     libmis_plugin_dummy \
     libmis_plugin_his \
@@ -881,6 +934,7 @@ PRODUCT_PACKAGES += \
     libopestriping \
     libos \
     libqshcamera \
+    librelight_only \
     libremosaic_wrapper \
     libremosaiclib \
     libscveCommon \
@@ -893,6 +947,7 @@ PRODUCT_PACKAGES += \
     libsnpe_dsp_domains_v2 \
     libsnpe_dsp_domains_v3 \
     libsnpe_loader \
+    libsupermoon \
     libsynx \
     libthreadutils \
     libtriplecam_optical_zoom_control \
@@ -901,6 +956,7 @@ PRODUCT_PACKAGES += \
     libubifocus \
     libvideoBokeh \
     libvidhance \
+    libwa_opticalzoom_fusion \
     libxmi_hdr_checker \
     libxmi_high_dynamic_range \
     libxmi_slow_motion_mein \
@@ -913,6 +969,10 @@ PRODUCT_PACKAGES += \
     vendor.qti.hardware.camera.postproc@1.0-service-impl \
     vendor.qti.hardware.vpp@1.1 \
     vendor.qti.hardware.vpp@1.2 \
+    vendor.xiaomi.hardware.bgservice@1.0-impl \
+    vendor.xiaomi.hardware.bgservice@1.0 \
+    vendor.xiaomi.hardware.campostproc@1.0-service-impl \
+    vendor.xiaomi.hardware.campostproc@1.0 \
     vendor.xiaomi.hardware.fingerprintextension@1.0 \
     vendor.xiaomi.hw.touchfeature@1.0 \
     vendor_lib_rfsa_adsp_bm2n00_bin \
@@ -968,7 +1028,13 @@ PRODUCT_PACKAGES += \
     vendor_lib_rfsa_adsp_misound_res_headphone_bin \
     vendor_lib_rfsa_adsp_misound_res_spk_bin \
     vendor_lib_rfsa_adsp_misound_res_spk4ch_bin \
+    libcamera_algoup_jni.xiaomi \
+    libcamera_mianode_jni.xiaomi \
+    libmicampostproc_client \
+    vendor.xiaomi.hardware.campostproc@1.0_system_ext \
+    libmiocr \
     vendor.xiaomi.hardware.fx.tunnel@1.0 \
+    MiuiCamera \
     batterysecret \
     dolbycodec2 \
     mfp-daemon \
