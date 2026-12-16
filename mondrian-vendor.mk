@@ -745,6 +745,8 @@ PRODUCT_PACKAGES += \
     com.xiaomi.node.smooth_transition \
     libdepthmapwrapper_secure \
     libQnnHtp \
+    libQnnHtpV69Skel \
+    libQnnHtpV69Stub \
     com.xiaomi.plugin.anchor \
     com.xiaomi.plugin.arcsoftsll \
     com.xiaomi.plugin.capbokeh \
@@ -888,6 +890,7 @@ PRODUCT_PACKAGES += \
     libcom.xiaomi.pluginutils \
     libcv_common \
     libcvp2_1 \
+    libcvpcpuRev_skel \
     libdapparamstorage \
     libdeflicker \
     libdlbdsservice \
@@ -1027,6 +1030,7 @@ PRODUCT_PACKAGES += \
     vendor_lib_rfsa_adsp_libQnnHtpAltPrepV69Skel_so \
     vendor_lib_rfsa_adsp_libSnpeHtpV69Skel_so \
     vendor_lib_rfsa_adsp_libapn_dsp_skel_so \
+    vendor_lib_rfsa_adsp_libarcsoft_beauty_hvx_skel_so \
     vendor_lib_rfsa_adsp_libbitml_nsp_v2_skel_so \
     vendor_lib_rfsa_adsp_libcvpdsp_2_1_so \
     vendor_lib_rfsa_adsp_libdspCV_skel_so \
@@ -1034,8 +1038,11 @@ PRODUCT_PACKAGES += \
     vendor_lib_rfsa_adsp_libfastcvadsp_so \
     vendor_lib_rfsa_adsp_libfastcvdsp_skel_so \
     vendor_lib_rfsa_adsp_libmialgo_basic_cdsp_skel_so \
+    vendor_lib_rfsa_adsp_libmialgo_low_light_align_cdsp_skel_so \
     vendor_lib_rfsa_adsp_libmialgo_mc_bokeh_cdsp_skel_so \
+    vendor_lib_rfsa_adsp_libmialgo_rfs_cdsp_skel_so \
     vendor_lib_rfsa_adsp_libmialgo_slow_motion_cdsp_skel_so \
+    vendor_lib_rfsa_adsp_libscveT2T_skel_so \
     vendor_lib_rfsa_adsp_libsnpe_dsp_v65_domains_v2_skel_so \
     vendor_lib_rfsa_adsp_libsnpe_dsp_v66_domains_v2_skel_so \
     vendor_lib_rfsa_adsp_libsnpe_dsp_v68_domains_v3_skel_so \
