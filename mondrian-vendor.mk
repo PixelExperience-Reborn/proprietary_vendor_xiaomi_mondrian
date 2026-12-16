@@ -831,6 +831,7 @@ PRODUCT_PACKAGES += \
     libSnpeHtpV69Stub \
     libTrueSight \
     libXMFaceFocus \
+    libaidenoiser \
     libalAILDC \
     libalAI_Seg \
     libalCFR \
@@ -858,6 +859,7 @@ PRODUCT_PACKAGES += \
     libarcsoft_super_night_raw \
     libarcsoft_zoom_high_dynamic_range \
     libbeauty_face_interface \
+    libbitmlengine \
     libbitmlenginev2 \
     libc++_shared \
     libcamera_scene \
@@ -868,11 +870,13 @@ PRODUCT_PACKAGES += \
     libcamxfdalgo \
     libcamxfdengine \
     libcamxhwnodecontext \
+    libcamxifestriping \
     libcamximageformatutils \
     libcamxqsatalgo \
     libcamxsettingsmanager \
     libcamxstatscore \
     libcamxswispiqmodule \
+    libcamxswprocessalgo \
     libcamxtintlessalgo \
     libceres \
     libchilog \
@@ -899,6 +903,9 @@ PRODUCT_PACKAGES += \
     libipebpsstriping \
     libipebpsstriping170 \
     libipebpsstriping480 \
+    libjpege \
+    libmctfengine_stub \
+    libmfGhostDetection \
     libmi_supernight_raw_checker \
     libmiai_deblur \
     libmiai_portraitsupernight \
@@ -924,7 +931,11 @@ PRODUCT_PACKAGES += \
     libmis_plugin_his \
     libmis_plugin_morpho \
     libmis_plugin_vidhance \
+    libmmcamera_bestats \
+    libmmcamera_cac3 \
+    libmmcamera_lscv35 \
     libmmcamera_mfnr \
+    libmmcamera_pdpc \
     libmorpho_ubwc \
     libmorpho_video_stabilizer \
     libmpbase \
@@ -933,6 +944,7 @@ PRODUCT_PACKAGES += \
     libopencv3a \
     libopestriping \
     libos \
+    libqll \
     libqshcamera \
     librelight_only \
     libremosaic_wrapper \
@@ -942,13 +954,16 @@ PRODUCT_PACKAGES += \
     libscveObjectSegmentation \
     libscveObjectTracker \
     libscveObjectTracker_stub \
+    libsfeShiftExtrapolation \
     libsn100u_fw \
     libsn220u_fw \
     libsnpe_dsp_domains_v2 \
     libsnpe_dsp_domains_v3 \
     libsnpe_loader \
     libsupermoon \
+    libswregistrationalgo \
     libsynx \
+    libtfestriping \
     libthreadutils \
     libtriplecam_optical_zoom_control \
     libtriplecam_video_optical_zoom \
@@ -1011,6 +1026,7 @@ PRODUCT_PACKAGES += \
     vendor_lib_rfsa_adsp_hrtf5c_bin \
     vendor_lib_rfsa_adsp_libQnnHtpAltPrepV69Skel_so \
     vendor_lib_rfsa_adsp_libSnpeHtpV69Skel_so \
+    vendor_lib_rfsa_adsp_libapn_dsp_skel_so \
     vendor_lib_rfsa_adsp_libbitml_nsp_v2_skel_so \
     vendor_lib_rfsa_adsp_libcvpdsp_2_1_so \
     vendor_lib_rfsa_adsp_libdspCV_skel_so \
