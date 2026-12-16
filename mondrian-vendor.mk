@@ -820,6 +820,7 @@ PRODUCT_PACKAGES += \
     com.qualcomm.mcx.distortionmapper \
     com.qualcomm.mcx.linearmapper \
     com.qualcomm.mcx.policy.mfl \
+    com.qualcomm.qti.mcx.usecase.extension \
     camera.qcom \
     camera.xiaomi \
     com.qti.chi.override \
