@@ -1058,7 +1058,6 @@ PRODUCT_PACKAGES += \
     vendor.xiaomi.hardware.campostproc@1.0_system_ext \
     libmiocr \
     vendor.xiaomi.hardware.fx.tunnel@1.0 \
-    MiuiCamera \
     batterysecret \
     dolbycodec2 \
     mfp-daemon \

@@ -13656,22 +13656,6 @@ cc_prebuilt_library_shared {
     device_specific: true,
 }
 
-android_app_import {
-    name: "MiuiCamera",
-    owner: "xiaomi",
-    apk: "proprietary/system_ext/priv-app/MiuiCamera/MiuiCamera.apk",
-    overrides: [
-        "Camera2",
-    ],
-    preprocessed: true,
-    presigned: true,
-    dex_preopt: {
-        enabled: false,
-    },
-    privileged: true,
-    system_ext_specific: true,
-}
-
 cc_prebuilt_binary {
     name: "batterysecret",
     owner: "xiaomi",

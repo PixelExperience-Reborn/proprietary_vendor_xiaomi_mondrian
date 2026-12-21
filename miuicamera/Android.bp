@@ -1,0 +1,48 @@
+//
+// SPDX-FileCopyrightText: PixelExperience-Reborn
+// SPDX-License-Identifier: Apache-2.0
+//
+// MIUI Camera 5.3.001510.1 of the Xiaomi 12 (cupid) global firmware
+// (device/xiaomi/mondrian/miuicamera/README.md). Written by hand: the
+// generated rules of this repository do not cover it. The APK is reproduced
+// into proprietary/ from the official OTA of
+// device/xiaomi/mondrian/miuicamera/ota-source.json, never committed.
+
+// The smali patches of device/xiaomi/mondrian/miuicamera/patches, applied to
+// the DEX files of the pinned APK; every other entry stays as it is.
+genrule {
+    name: "MiuiCameraPatchedApk",
+    tools: [
+        "miuicamera-patcher",
+        "smali-baksmali",
+        "android-smali",
+    ],
+    srcs: [
+        "proprietary/product/priv-app/MiuiCamera/MiuiCamera.apk",
+        ":miuicamera-smali-patches",
+    ],
+    out: ["MiuiCamera.apk"],
+    cmd: "$(location miuicamera-patcher) " +
+        "--input $(location proprietary/product/priv-app/MiuiCamera/MiuiCamera.apk) " +
+        "--output $(out) --work-dir $(genDir)/work " +
+        "--baksmali $(location smali-baksmali) --smali $(location android-smali) " +
+        "--expect-sha256 4594f26de9976d34283bdfc7986c8bc759a8c9edc9a8b395b4c644128f1dc6af " +
+        "$(locations :miuicamera-smali-patches)",
+}
+
+// Signed with the platform certificate (its signature permissions and hidden
+// API access), a privileged app of system_ext, instead of AOSP Camera2.
+android_app_import {
+    name: "MiuiCamera",
+    owner: "xiaomi",
+    apk: ":MiuiCameraPatchedApk",
+    certificate: "platform",
+    privileged: true,
+    system_ext_specific: true,
+    overrides: [
+        "Camera2",
+    ],
+    dex_preopt: {
+        enabled: false,
+    },
+}
