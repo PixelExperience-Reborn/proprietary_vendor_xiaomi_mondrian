@@ -975,6 +975,12 @@ PRODUCT_PACKAGES += \
     libubifocus \
     libvideoBokeh \
     libvidhance \
+    libvidhance_active_ois \
+    libvidhance_face_stabilizer \
+    libvidhance_horizon_correction \
+    libvidhance_ldc \
+    libvidhance_stabilizer \
+    libvidhance_super_stabilization \
     libwa_opticalzoom_fusion \
     libxmi_hdr_checker \
     libxmi_high_dynamic_range \
