@@ -565,6 +565,16 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/mondrian/proprietary/vendor/etc/thermal-yuanshen.conf:$(TARGET_COPY_OUT_VENDOR)/etc/thermal-yuanshen.conf \
     vendor/xiaomi/mondrian/proprietary/vendor/etc/thermald-devices.conf:$(TARGET_COPY_OUT_VENDOR)/etc/thermald-devices.conf \
     vendor/xiaomi/mondrian/proprietary/vendor/etc/usecaseKvManager.xml:$(TARGET_COPY_OUT_VENDOR)/etc/usecaseKvManager.xml \
+    vendor/xiaomi/mondrian/proprietary/vendor/firmware/0_seqbinwav_P_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/0_seqbinwav_P_RTP.bin \
+    vendor/xiaomi/mondrian/proprietary/vendor/firmware/1_seqbinwav_P_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/1_seqbinwav_P_RTP.bin \
+    vendor/xiaomi/mondrian/proprietary/vendor/firmware/2_seqbinwav_P_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/2_seqbinwav_P_RTP.bin \
+    vendor/xiaomi/mondrian/proprietary/vendor/firmware/3_seqbinwav_P_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/3_seqbinwav_P_RTP.bin \
+    vendor/xiaomi/mondrian/proprietary/vendor/firmware/4_seqbinwav_P_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/4_seqbinwav_P_RTP.bin \
+    vendor/xiaomi/mondrian/proprietary/vendor/firmware/5_seqbinwav_P_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/5_seqbinwav_P_RTP.bin \
+    vendor/xiaomi/mondrian/proprietary/vendor/firmware/6_seqbinwav_P_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/6_seqbinwav_P_RTP.bin \
+    vendor/xiaomi/mondrian/proprietary/vendor/firmware/7_seqbinwav_P_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/7_seqbinwav_P_RTP.bin \
+    vendor/xiaomi/mondrian/proprietary/vendor/firmware/8_seqbinwav_P_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/8_seqbinwav_P_RTP.bin \
+    vendor/xiaomi/mondrian/proprietary/vendor/firmware/9_seqbinwav_P_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/9_seqbinwav_P_RTP.bin \
     vendor/xiaomi/mondrian/proprietary/vendor/firmware/CAMERA_ICP.b00:$(TARGET_COPY_OUT_VENDOR)/firmware/CAMERA_ICP.b00 \
     vendor/xiaomi/mondrian/proprietary/vendor/firmware/CAMERA_ICP.b01:$(TARGET_COPY_OUT_VENDOR)/firmware/CAMERA_ICP.b01 \
     vendor/xiaomi/mondrian/proprietary/vendor/firmware/CAMERA_ICP.b02:$(TARGET_COPY_OUT_VENDOR)/firmware/CAMERA_ICP.b02 \
@@ -834,6 +844,8 @@ PRODUCT_PACKAGES += \
     libSnpeHtpV69Stub \
     libTrueSight \
     libXMFaceFocus \
+    libaachaptics \
+    libagmdevice \
     libaidenoiser \
     libalAILDC \
     libalAI_Seg \
@@ -990,6 +1002,7 @@ PRODUCT_PACKAGES += \
     libswgamedap \
     libswvqe \
     vendor.dolby.hardware.dms@2.0-impl \
+    vendor.hardware.vibratorfeature.IVibratorExt-V1-ndk_platform \
     vendor.qti.hardware.camera.aon@1.0-service-impl \
     vendor.qti.hardware.camera.postproc@1.0-service-impl \
     vendor.qti.hardware.vpp@1.1 \
@@ -1069,5 +1082,6 @@ PRODUCT_PACKAGES += \
     mfp-daemon \
     vendor.dolby.hardware.dms@2.0-service \
     vendor.qti.camera.provider@2.7-service_64 \
+    vendor.xiaomi.hardware.vibratorfeature.service \
     mi_thermald \
     touch_report
