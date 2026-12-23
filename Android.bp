@@ -14102,6 +14102,7 @@ cc_prebuilt_binary {
                 "proprietary/vendor/bin/hw/vendor.xiaomi.hardware.vibratorfeature.service",
             ],
             shared_libs: [
+                "libutils_thread_shim",
                 "android.hardware.vibrator-V1-ndk",
                 "vendor.hardware.vibratorfeature.IVibratorExt-V1-ndk_platform",
                 "libcutils",
