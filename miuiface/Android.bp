@@ -1,0 +1,45 @@
+//
+// SPDX-FileCopyrightText: PixelExperience-Reborn
+// SPDX-License-Identifier: Apache-2.0
+//
+// The face engine of the stock OS3.0.8.0.VMNCNXM firmware, com.miui.face
+// 1.44.0-A140031 (device/xiaomi/mondrian/miuiface/README.md). Written by hand:
+// the generated rules of this repository do not cover it. The APK is
+// reproduced into proprietary/ from the official OTA of
+// device/xiaomi/sm8450-common/proprietary/ota-source.json, never committed.
+
+// The pinned APK with the miui.* compat classes of
+// device/xiaomi/mondrian/miuiface/compat as classes2.dex; every other entry
+// stays as it is.
+genrule {
+    name: "MiuiFacePackedApk",
+    tools: [
+        "miuiface-packer",
+        "android-smali",
+    ],
+    srcs: [
+        "proprietary/product/app/Biometric/Biometric.apk",
+        ":miuiface-compat-smali",
+    ],
+    out: ["MiuiFace.apk"],
+    cmd: "$(location miuiface-packer) " +
+        "--input $(location proprietary/product/app/Biometric/Biometric.apk) " +
+        "--output $(out) --work-dir $(genDir)/work " +
+        "--smali $(location android-smali) " +
+        "--expect-sha256 e6d45d367567482302d67df6f0d424847c5661071130260099280b153c167750 " +
+        "$(locations :miuiface-compat-smali)",
+}
+
+// Signed with the platform certificate: the engine runs in the system uid
+// (android:sharedUserId="android.uid.system"), as on HyperOS, and registers
+// miui.face.FaceService for the face HAL of system_server.
+android_app_import {
+    name: "MiuiFace",
+    owner: "xiaomi",
+    apk: ":MiuiFacePackedApk",
+    certificate: "platform",
+    system_ext_specific: true,
+    dex_preopt: {
+        enabled: false,
+    },
+}
